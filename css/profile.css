@@ -1,244 +1,391 @@
-body {
-  font-family: "Poppins", sans-serif;
-  margin: 0;
-  background-color: #f8fafc;
+
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+* {
+    box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f8fafc;
+    font-family: "Poppins", sans-serif;
+    color: #1e293b;
+}
+
+
+/* =====================================
+   SIDEBAR
+   Original dimensions preserved
+===================================== */
+
 .sidebar {
-  width: 250px;
-  height: 100vh;
-  padding: 20px;
-  position: fixed;
-  top: 0;
-  left: 0;
-  background-color: #0c5ee2;
-  color: #ffffff;
-  overflow-y: auto;
-  box-sizing: border-box;
+    width: 250px;
+    height: 100vh;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #0c5ee2;
+    color: #ffffff;
+    overflow-y: auto;
+    z-index: 10;
 }
 
 .sidebartag {
-  color: #ffffff;
-  font-size: 1.8rem;
-  margin: 10px 0 30px;
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 10px 0 30px;
 }
 
 aside nav ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 aside nav ul li {
-  margin-bottom: 15px;
+    margin-bottom: 15px;
 }
 
 aside nav ul li a {
-  display: block;
-  padding: 12px 15px;
-  text-decoration: none;
-  color: #ffffff;
-  font-size: 1.1rem;
-  font-weight: 500;
-  border-radius: 8px;
-  transition: background-color 0.3s ease;
+    display: block;
+    padding: 12px 15px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
 }
 
-aside nav ul li a:hover {
-  background-color: #583aed;
-  color: #ffffff;
+aside nav ul li a:hover,
+aside nav ul li a[aria-current="page"] {
+    background-color: #084bb8;
+    color: #ffffff;
 }
+
+
+/* =====================================
+   PROFILE CONTENT
+===================================== */
 
 .profile-content {
-  margin-left: 250px;
-  margin-top: 20px;
-  background-color: #f8fafc;
-  padding: 10px;
-  min-height: 100vh;
-  box-sizing: border-box;
+    width: calc(100% - 250px);
+    min-height: 100vh;
+    margin-left: 250px;
+    margin-top: 0;
+    padding: 30px;
+    background-color: #f8fafc;
 }
 
+
+/* =====================================
+   PROFILE HEADER
+===================================== */
+
 header {
-  padding: 20px;
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 10px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
 }
 
 .heading {
-  margin: 0 0 8px;
-  color: #583aed;
-  font-size: 2rem;
-  white-space: nowrap;
+    margin: 0 0 8px;
+    color: #0c5ee2;
+    font-size: 2rem;
+    font-weight: 600;
+    white-space: normal;
 }
 
 .information {
-  display: block;
-  font-size: 1rem;
-  font-weight: 400;
-  color: #64748b;
-  line-height: 1.6;
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: #64748b;
+    line-height: 1.6;
 }
+
+
+/* =====================================
+   PROFILE IMAGE CONTAINER
+===================================== */
 
 .profile-image-container {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 25px;
-  width: 100%;
-  margin-top: 25px;
-  padding: 25px;
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  color: #1e293b;
-  box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    width: 100%;
+    margin-top: 25px;
+    padding: 25px;
+
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    color: #1e293b;
+
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
 }
+
+
+/* =====================================
+   PROFILE PICTURE
+===================================== */
 
 .profile-picture {
-  display: block;
-  width: 100px;
-  height: 100px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  object-fit: cover;
-  background-color: #dbeafe;
+    display: block;
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #dbeafe;
+    border: 3px solid #e2e8f0;
 }
 
+
+/* =====================================
+   PROFILE INFORMATION
+===================================== */
+
 .profile-info {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  min-width: 0;
-  flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    flex: 1;
 }
 
 .profile-name {
-  margin: 0 0 8px;
-  color: #1e293b;
-  font-size: 1.5rem;
-  font-weight: 600;
+    margin: 0 0 8px;
+    color: #1e293b;
+    font-size: 1.5rem;
+    font-weight: 600;
 }
 
 .profile-email {
-  margin: 0;
-  color: #64748b;
-  font-size: 1rem;
-  font-weight: 400;
-  overflow-wrap: anywhere;
+    margin: 0;
+    color: #64748b;
+    font-size: 1rem;
+    font-weight: 400;
+    overflow-wrap: anywhere;
 }
+
+
+/* =====================================
+   EDIT ICON
+===================================== */
 
 .edit-icon {
-  width: 20px;
-  height: 20px;
-  object-fit: contain;
-  flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
 }
+
+
+/* =====================================
+   PROFILE ACTIONS
+===================================== */
 
 .profile-actions {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 10px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
 }
+
+.edit-profile-button,
+.change-password-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 11px 18px;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-profile-button {
+    background-color: #0c5ee2;
+    color: #ffffff;
+    border: 1px solid #0c5ee2;
+}
+
+.edit-profile-button:hover {
+    background-color: #084bb8;
+    border-color: #084bb8;
+}
+
+.change-password-button {
+    background-color: #ffffff;
+    color: #0c5ee2;
+    border: 1px solid #0c5ee2;
+}
+
+.change-password-button:hover {
+    background-color: #eff6ff;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
 
 @media (max-width: 768px) {
-  .sidebar {
-    width: 180px;
-    padding: 15px;
-  }
 
-  .sidebartag {
-    font-size: 1.4rem;
-  }
+    .sidebar {
+        width: 180px;
+        padding: 15px;
+    }
 
-  aside nav ul li a {
-    padding: 10px;
-    font-size: 0.95rem;
-  }
+    .sidebartag {
+        font-size: 1.4rem;
+    }
 
-  .profile-content {
-    margin-left: 180px;
-    padding: 12px;
-  }
+    aside nav ul li a {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
 
-  header {
-    padding: 15px;
-  }
+    .profile-content {
+        width: calc(100% - 180px);
+        margin-left: 180px;
+        padding: 15px;
+    }
 
-  .heading {
-    font-size: 1.6rem;
-    white-space: normal;
-  }
+    header {
+        padding: 18px;
+    }
 
-  .information {
-    font-size: 0.9rem;
-  }
+    .heading {
+        font-size: 1.6rem;
+    }
 
-  .profile-image-container {
-    gap: 15px;
-    padding: 15px;
-  }
+    .information {
+        font-size: 0.9rem;
+    }
 
-  .profile-picture {
-    width: 75px;
-    height: 75px;
-  }
+    .profile-image-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 20px;
+    }
 
-  .profile-name {
-    font-size: 1.2rem;
-  }
+    .profile-picture {
+        width: 75px;
+        height: 75px;
+    }
 
-  .profile-email {
-    font-size: 0.85rem;
-  }
+    .profile-name {
+        font-size: 1.2rem;
+    }
 
-  .edit-icon {
-    width: 18px;
-    height: 18px;
-  }
+    .profile-email {
+        font-size: 0.85rem;
+    }
+
+    .edit-icon {
+        width: 18px;
+        height: 18px;
+    }
 }
 
+
+/* =====================================
+   SMALL MOBILE RESPONSIVENESS
+===================================== */
+
 @media (max-width: 480px) {
-  .sidebar {
-    width: 130px;
-    padding: 10px;
-  }
 
-  .sidebartag {
-    font-size: 1.1rem;
-  }
+    .sidebar {
+        width: 130px;
+        padding: 10px;
+    }
 
-  aside nav ul li a {
-    padding: 8px;
-    font-size: 0.8rem;
-  }
+    .sidebartag {
+        font-size: 1.1rem;
+    }
 
-  .profile-content {
-    margin-left: 130px;
-    padding: 10px;
-  }
+    aside nav ul li a {
+        padding: 8px;
+        font-size: 0.8rem;
+    }
 
-  .profile-image-container {
-    gap: 10px;
-    padding: 12px;
-  }
+    .profile-content {
+        width: calc(100% - 130px);
+        margin-left: 130px;
+        padding: 10px;
+    }
 
-  .profile-picture {
-    width: 55px;
-    height: 55px;
-  }
+    header {
+        padding: 12px;
+    }
 
-  .profile-name {
-    font-size: 1rem;
-  }
+    .heading {
+        font-size: 1.3rem;
+    }
 
-  .profile-email {
-    font-size: 0.75rem;
-  }
+    .information {
+        font-size: 0.78rem;
+    }
 
-  .edit-icon {
-    width: 16px;
-    height: 16px;
-  }
+    .profile-image-container {
+        gap: 15px;
+        padding: 12px;
+    }
+
+    .profile-picture {
+        width: 55px;
+        height: 55px;
+    }
+
+    .profile-name {
+        font-size: 1rem;
+    }
+
+    .profile-email {
+        font-size: 0.75rem;
+    }
+
+    .edit-icon {
+        width: 16px;
+        height: 16px;
+    }
+
+    .profile-actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .edit-profile-button,
+    .change-password-button {
+        width: 100%;
+        padding: 10px;
+        font-size: 0.78rem;
+    }
+
 }

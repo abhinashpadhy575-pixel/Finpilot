@@ -1,15 +1,22 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Budget</title>
+
+    <title>Finpilot | Budget</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
+
+    <!-- CSS File -->
     <link rel="stylesheet" href="../css/budget.css">
 </head>
 
@@ -34,7 +41,7 @@
                 </li>
 
                 <li>
-                    <a href="budget.html">Budget</a>
+                    <a href="budget.html" aria-current="page">Budget</a>
                 </li>
 
                 <li>
@@ -43,3 +50,227 @@
             </ul>
         </nav>
     </aside>
+
+
+    <!-- Main Content -->
+    <main class="content">
+
+        <!-- Budget Header -->
+        <section class="budget-section">
+
+            <div class="budget-header">
+
+                <div>
+                    <h2>Budget Overview</h2>
+                    <p>Monitor your monthly budget and manage your spending.</p>
+                </div>
+
+                <div class="budget-actions">
+
+                    <input
+                        type="month"
+                        id="budgetMonth"
+                        aria-label="Select budget month">
+
+                    <button type="button" class="add-budget-btn">
+                        + Add Budget
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Budget Summary Cards -->
+            <div class="budget-summary">
+
+                <!-- Total Budget -->
+                <div class="budget-card">
+                    <h4>Total Budget</h4>
+                    <h2 id="totalBudget">₹50,000</h2>
+                    <p>Your monthly spending limit</p>
+                </div>
+
+
+                <!-- Total Spent -->
+                <div class="budget-card">
+                    <h4>Total Spent</h4>
+                    <h2 id="totalSpent">₹28,500</h2>
+                    <p>Amount spent this month</p>
+                </div>
+
+
+                <!-- Remaining Budget -->
+                <div class="budget-card">
+                    <h4>Remaining Budget</h4>
+                    <h2 id="remainingBudget">₹21,500</h2>
+                    <p>Available amount to spend</p>
+                </div>
+
+            </div>
+
+
+            <!-- Overall Budget Progress -->
+            <div class="budget-progress-card">
+
+                <div class="progress-header">
+                    <h3>Overall Budget Usage</h3>
+                    <span>57%</span>
+                </div>
+
+                <div class="progress-track"
+                     role="progressbar"
+                     aria-label="Overall budget usage"
+                     aria-valuenow="57"
+                     aria-valuemin="0"
+                     aria-valuemax="100">
+
+                    <div class="progress-fill" style="width: 57%;"></div>
+
+                </div>
+
+                <p>You have used 57% of your monthly budget.</p>
+
+            </div>
+
+
+            <!-- Category-wise Budget -->
+            <div class="category-budget">
+
+                <div class="category-header">
+
+                    <div>
+                        <h3>Category-wise Budget</h3>
+                        <p>Track your spending across different categories.</p>
+                    </div>
+
+                    <button type="button" class="manage-budget-btn">
+                        Manage Budgets
+                    </button>
+
+                </div>
+
+
+                <div class="category-budget-list">
+
+                    <!-- Food and Dining -->
+                    <div class="category-budget-item">
+
+                        <div class="category-info">
+
+                            <div>
+                                <h4>Food & Dining</h4>
+                                <p>₹8,000 spent of ₹12,000</p>
+                            </div>
+
+                            <span>67%</span>
+
+                        </div>
+
+                        <div class="progress-track"
+                             role="progressbar"
+                             aria-label="Food and Dining budget usage"
+                             aria-valuenow="67"
+                             aria-valuemin="0"
+                             aria-valuemax="100">
+
+                            <div class="progress-fill" style="width: 67%;"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Shopping -->
+                    <div class="category-budget-item">
+
+                        <div class="category-info">
+
+                            <div>
+                                <h4>Shopping</h4>
+                                <p>₹6,000 spent of ₹10,000</p>
+                            </div>
+
+                            <span>60%</span>
+
+                        </div>
+
+                        <div class="progress-track"
+                             role="progressbar"
+                             aria-label="Shopping budget usage"
+                             aria-valuenow="60"
+                             aria-valuemin="0"
+                             aria-valuemax="100">
+
+                            <div class="progress-fill" style="width: 60%;"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Transportation -->
+                    <div class="category-budget-item">
+
+                        <div class="category-info">
+
+                            <div>
+                                <h4>Transportation</h4>
+                                <p>₹4,500 spent of ₹5,000</p>
+                            </div>
+
+                            <span>90%</span>
+
+                        </div>
+
+                        <div class="progress-track"
+                             role="progressbar"
+                             aria-label="Transportation budget usage"
+                             aria-valuenow="90"
+                             aria-valuemin="0"
+                             aria-valuemax="100">
+
+                            <div class="progress-fill" style="width: 90%;"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Entertainment -->
+                    <div class="category-budget-item">
+
+                        <div class="category-info">
+
+                            <div>
+                                <h4>Entertainment</h4>
+                                <p>₹2,000 spent of ₹5,000</p>
+                            </div>
+
+                            <span>40%</span>
+
+                        </div>
+
+                        <div class="progress-track"
+                             role="progressbar"
+                             aria-label="Entertainment budget usage"
+                             aria-valuenow="40"
+                             aria-valuemin="0"
+                             aria-valuemax="100">
+
+                            <div class="progress-fill" style="width: 40%;"></div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,18 +8,23 @@
 
     <title>Profile | Finpilot</title>
 
-
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 
+    <!-- CSS -->
     <link rel="stylesheet" href="../css/profile.css">
 </head>
 
 <body>
 
+    <!-- Sidebar -->
     <aside class="sidebar">
+
         <nav>
             <h1 class="sidebartag">Navigation</h1>
 
@@ -40,49 +46,75 @@
                 </li>
 
                 <li>
-                    <a href="profile.html">Profile</a>
+                    <a href="profile.html" aria-current="page">Profile</a>
                 </li>
             </ul>
         </nav>
+
     </aside>
 
 
+    <!-- Main Profile Content -->
     <main class="profile-content">
 
+        <!-- Page Header -->
+        <header class="profile-header">
 
-        <header>
             <h1 class="heading">My Profile</h1>
 
-            <span class="information">
-                Manage your personal information and account settings
-            </span>
+            <p class="information">
+                Manage your personal information and account settings.
+            </p>
+
         </header>
 
 
-        <div class="profile-image-container">
+        <!-- Profile Information -->
+        <section class="profile-image-container">
 
-            <img src="../images/user.png" alt="Profile Picture" class="profile-picture">
+            <div class="profile-details">
 
-            <div class="profile-info">
-                <h2 class="profile-name">XYZ</h2>
+                <img
+                    src="../images/user.png"
+                    alt="Profile Picture"
+                    class="profile-picture">
 
-                <p class="profile-email">
-                    xyz@example.com
-                </p>
+                <div class="profile-info">
+
+                    <h2 class="profile-name">XYZ</h2>
+
+                    <p class="profile-email">
+                        xyz@example.com
+                    </p>
+
+                </div>
+
             </div>
+
+
+            <!-- Profile Actions -->
             <div class="profile-actions">
-                <img src="../images/edit.png" alt="Edit Icon" class="edit-icon">
-            </div>
-            <div class="profile-actions">
-                <button class="edit-profile-button">Edit Profile</button>
-                <button class="change-password-button">Change Password</button>
-            </div>
-        </div>
 
-        </div>
+                <button type="button" class="edit-profile-button">
+
+                    <img
+                        src="../images/edit.png"
+                        alt=""
+                        class="edit-icon">
+
+                    Edit Profile
+
+                </button>
+
+                <button type="button" class="change-password-button">
+                    Change Password
+                </button>
+
+            </div>
+
+        </section>
 
     </main>
 
 </body>
-
 </html>

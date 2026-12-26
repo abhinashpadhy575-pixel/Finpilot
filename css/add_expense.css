@@ -26,52 +26,46 @@ body.add-expense-page * {
   scroll-behavior: smooth;
 }
 
-body.add-expense-page .sidebar {
+.sidebar {
   width: 250px;
-  min-width: 250px;
   height: 100vh;
   padding: 20px;
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 100;
-  margin: 0;
-  background: linear-gradient(180deg, #0c5ee2 0%, #583aed 100%);
+  background-color: #0c5ee2;
   color: #ffffff;
   overflow-y: auto;
-  box-shadow: 4px 0 20px rgba(15, 23, 42, 0.08);
 }
-
-body.add-expense-page .sidebartag {
+.sidebartag {
   color: #ffffff;
   font-size: 1.8rem;
-  font-weight: 600;
   margin: 10px 0 30px;
 }
 
-body.add-expense-page aside nav ul {
+aside nav ul {
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
-body.add-expense-page aside nav ul li {
-  margin-bottom: 12px;
+aside nav ul li {
+  margin-bottom: 15px;
 }
 
-body.add-expense-page aside nav ul li a {
+aside nav ul li a {
   display: block;
   padding: 12px 15px;
   text-decoration: none;
   color: #ffffff;
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   font-weight: 500;
   border-radius: 8px;
   transition: background-color 0.3s ease;
 }
 
-body.add-expense-page aside nav ul li a:hover {
-  background-color: var(--sidebar-hover);
+aside nav ul li a:hover {
+  background-color: #583aed;
   color: #ffffff;
 }
 
