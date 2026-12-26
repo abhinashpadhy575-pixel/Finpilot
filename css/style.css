@@ -11,7 +11,6 @@ body {
   color: #1e293b;
 }
 
-
 header {
   text-align: center;
   padding: 20px;
@@ -53,7 +52,6 @@ header {
   margin: 10px 0 30px;
 }
 
-
 aside nav ul {
   list-style: none;
   padding: 0;
@@ -80,7 +78,6 @@ aside nav ul li a:hover {
   color: #ffffff;
 }
 
-
 main {
   margin-left: 250px;
   padding: 30px;
@@ -101,7 +98,6 @@ main {
   font-size: 1.3rem;
   color: #f303e7;
 }
-
 
 .summary-cards {
   display: flex;
@@ -141,7 +137,6 @@ main {
   color: #4f46e5;
 }
 
-
 .recent-expenses {
   background-color: #ffffff;
   margin-top: 30px;
@@ -157,7 +152,6 @@ main {
   color: #4f46e5;
 }
 
-
 .spending-overview {
   background-color: #ffffff;
   margin-top: 30px;
@@ -171,7 +165,6 @@ main {
   margin-top: 0;
   color: #4f46e5;
 }
-
 
 section p {
   color: #475569;
